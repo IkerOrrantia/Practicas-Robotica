@@ -25,6 +25,7 @@ setup(
     entry_points={
         'console_scripts': [
             'image_subscriber = practica2_vision.image_subscriber:main',
+            'image_processor = practica2_vision.image_processor:main',
         ],
     },
 )
